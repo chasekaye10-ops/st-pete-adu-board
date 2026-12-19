@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-19",
+  "startedAt": "2026-12-19T15:25:37.553Z",
+  "completedAt": "2026-12-19T15:25:54.922Z",
+  "mode": "wide",
+  "gateReason": "Parcel self-test passed; fewer than three new eligible narrow candidates",
+  "dryRun": false,
+  "parcelSelfTest": {
+    "ok": true,
+    "parcel": {
+      "adu": "yes",
+      "ambiguous": false,
+      "checkedAt": "2026-12-19T15:25:38.061Z",
+      "url": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271521%2512TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json",
+      "returnedCount": 1,
+      "matchedAddress": "1521  12TH ST S",
+      "zoning": "NT-2",
+      "reason": "NT Zoning and Greater or equal to 4,500 sq. ft.",
+      "criteria": "Meets criteria for ADU",
+      "lotSf": 6225.23341117
+    },
+    "passed": true
+  },
+  "sources": [
+    {
+      "mode": "narrow",
+      "candidates": [],
+      "sources": [
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg,Central_Oak_Park/",
+          "fetchedAt": "2026-12-19T15:25:38.856Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Homes.com",
+          "url": "https://www.homes.com/saint-petersburg-fl/central-oak-park-neighborhood/houses-for-sale/",
+          "fetchedAt": "2026-12-19T15:25:38.966Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+          "fetchedAt": "2026-12-19T15:25:39.063Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Zillow",
+          "url": "https://www.zillow.com/thirteenth-st-heights-saint-petersburg-fl/",
+          "fetchedAt": "2026-12-19T15:25:39.132Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Coldwell Banker",
+          "url": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+          "fetchedAt": "2026-12-19T15:25:39.225Z",
+          "candidates": [],
+          "failure": "Timeout after 15000ms",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg,Historic_Kenwood/",
+          "fetchedAt": "2026-12-19T15:25:54.228Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Homes.com",
+          "url": "https://www.homes.com/saint-petersburg-fl/historic-kenwood-neighborhood/houses-for-sale/",
+          "fetchedAt": "2026-12-19T15:25:54.332Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "mode": "wide",
+      "candidates": [],
+      "sources": [
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg/33705/",
+          "fetchedAt": "2026-12-19T15:25:54.472Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Zillow",
+          "url": "https://www.zillow.com/saint-petersburg-fl-33705/",
+          "fetchedAt": "2026-12-19T15:25:54.546Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg/33712/",
+          "fetchedAt": "2026-12-19T15:25:54.624Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Zillow",
+          "url": "https://www.zillow.com/saint-petersburg-fl-33712/",
+          "fetchedAt": "2026-12-19T15:25:54.715Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg/33713/",
+          "fetchedAt": "2026-12-19T15:25:54.795Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Zillow",
+          "url": "https://www.zillow.com/saint-petersburg-fl-33713/",
+          "fetchedAt": "2026-12-19T15:25:54.857Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        }
+      ],
+      "truncated": false
+    }
+  ],
+  "queriedAddresses": 0,
+  "matchedAddresses": 0,
+  "newEligibleNarrow": 0,
+  "changes": [],
+  "failures": [
+    "Trulia: HTTP 403",
+    "Homes.com: HTTP 403",
+    "Zillow: HTTP 403",
+    "Coldwell Banker: Timeout after 15000ms"
+  ],
+  "stateChanged": false,
+  "delistingEvaluated": false
+}
