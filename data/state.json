@@ -12937,6 +12937,29 @@
           "detail": "{\"address\":\"1234 13TH AVENUE S\",\"price\":410000,\"houseSf\":1240,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$331;\"}",
           "sourceUrl": "https://www.trulia.com/home/1234-13th-ave-s-saint-petersburg-fl-33705-47182098",
           "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$331;"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:36:53.236Z",
+          "detail": "{\"address\":\"1234 13TH AVENUE S\",\"price\":410000,\"houseSf\":1240,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$331;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1234-13th-ave-s-saint-petersburg-fl-33705-47182098",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$331;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:11.674Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:11.674Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271234%2513TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"1234  13TH AVE S\",\"zoning\":\"NT-2\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5627.00202594}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271234%2513TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"1234 13TH AVENUE S\",\"price\":410000,\"houseSf\":1240,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$331;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1234-13th-ave-s-saint-petersburg-fl-33705-47182098",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$331;"
         }
       ],
       "history": [
@@ -12951,7 +12974,7 @@
           "note": "[{\"id\":\"listing-68823ce9a1ff\",\"address\":\"1234 13th Ave S\",\"field\":\"price\",\"before\":240000,\"after\":410000},{\"id\":\"listing-68823ce9a1ff\",\"address\":\"1234 13th Ave S\",\"field\":\"adu\",\"before\":\"unknown\",\"after\":\"yes\"},{\"id\":\"listing-68823ce9a1ff\",\"address\":\"1234 13th Ave S\",\"field\":\"lotSf\",\"before\":5627,\"after\":5627.00202594}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5627.00202594,
       "zoning": "NT-2"
     },
@@ -14523,6 +14546,21 @@
           "capturedAt": "2026-12-14T01:40:05.424Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:05.424Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271120%2511TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"1120  11TH AVE S\",\"zoning\":\"NT-2\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":7014.25475105}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271120%2511TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:36:53.236Z",
+          "detail": "{\"address\":\"1120 11TH AVENUE S\",\"price\":299900,\"houseSf\":1237,\"bedsBaths\":\"3/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:2005;eightBitItem|traditional:Price/Sqft:$242;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1120-11th-ave-s-saint-petersburg-fl-33705-68597427",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:2005;eightBitItem|traditional:Price/Sqft:$242;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:11.389Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:11.389Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271120%2511TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"1120  11TH AVE S\",\"zoning\":\"NT-2\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":7014.25475105}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271120%2511TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -14536,7 +14574,7 @@
           "note": "[{\"id\":\"listing-2b19eb5b3f8b\",\"address\":\"1120 11th Ave S\",\"field\":\"adu\",\"before\":\"unknown\",\"after\":\"yes\"},{\"id\":\"listing-2b19eb5b3f8b\",\"address\":\"1120 11th Ave S\",\"field\":\"lotSf\",\"before\":7014,\"after\":7014.25475105}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 7014.25475105,
       "zoning": "NT-2"
     },
@@ -17736,7 +17774,7 @@
     {
       "id": "listing-8a264d96fdf6",
       "address": "1532 13th St S",
-      "price": 269000,
+      "price": 225000,
       "bedsBaths": "3/1",
       "houseSf": 1156,
       "maxAdu": 775,
@@ -18884,6 +18922,21 @@
           "capturedAt": "2026-12-14T01:40:06.493Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:06.493Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271532%2513TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"1532  13TH ST S\",\"zoning\":\"NT-2\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":6616.65824757}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271532%2513TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:36:53.236Z",
+          "detail": "{\"address\":\"1532 13TH STREET S\",\"price\":225000,\"houseSf\":1156,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1934;eightBitItem|traditional:Price/Sqft:$195;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1532-13th-st-s-saint-petersburg-fl-33705-81409354",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1934;eightBitItem|traditional:Price/Sqft:$195;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:11.791Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:11.791Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271532%2513TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"1532  13TH ST S\",\"zoning\":\"NT-2\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":6616.65824757}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271532%2513TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -18911,9 +18964,14 @@
           "at": "2026-10-30T16:36:58.576Z",
           "price": 269000,
           "note": "[{\"id\":\"listing-8a264d96fdf6\",\"address\":\"1532 13th St S\",\"field\":\"price\",\"before\":300000,\"after\":269000}]"
+        },
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 225000,
+          "note": "[{\"id\":\"listing-8a264d96fdf6\",\"address\":\"1532 13th St S\",\"field\":\"price\",\"before\":269000,\"after\":225000}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 6616.65824757,
       "zoning": "NT-2"
     },
@@ -22172,7 +22230,7 @@
     {
       "id": "listing-c4d7fabc94bb",
       "address": "977 27th Ave S",
-      "price": 341000,
+      "price": 329500,
       "bedsBaths": "3/1",
       "houseSf": 1308,
       "maxAdu": 800,
@@ -22223,6 +22281,14 @@
           "detail": "{\"address\":\"977 27TH AVENUE S\",\"price\":341000,\"houseSf\":1308,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1970;eightBitItem|traditional:Price/Sqft:$261;\"}",
           "sourceUrl": "https://www.trulia.com/home/977-27th-ave-s-saint-petersburg-fl-33705-47289937",
           "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1970;eightBitItem|traditional:Price/Sqft:$261;"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"977 27TH AVENUE S\",\"price\":329500,\"houseSf\":1308,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1970;eightBitItem|traditional:Price/Sqft:$252;\"}",
+          "sourceUrl": "https://www.trulia.com/home/977-27th-ave-s-saint-petersburg-fl-33705-47289937",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1970;eightBitItem|traditional:Price/Sqft:$252;"
         }
       ],
       "history": [
@@ -22235,9 +22301,14 @@
           "at": "2026-09-28T18:02:19.920Z",
           "price": 341000,
           "note": "[{\"id\":\"listing-c4d7fabc94bb\",\"address\":\"977 27th Ave S\",\"field\":\"price\",\"before\":346500,\"after\":341000}]"
+        },
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 329500,
+          "note": "[{\"id\":\"listing-c4d7fabc94bb\",\"address\":\"977 27th Ave S\",\"field\":\"price\",\"before\":341000,\"after\":329500}]"
         }
       ],
-      "updatedAt": "2026-09-30T16:20:35.355Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5045.74,
       "zoning": "NS-1"
     },
@@ -34620,6 +34691,29 @@
           "detail": "{\"address\":\"1005 16TH AVENUE S\",\"price\":229000,\"houseSf\":1589,\"bedsBaths\":\"3/2.5\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$144;\"}",
           "sourceUrl": "https://www.trulia.com/home/1005-16th-ave-s-saint-petersburg-fl-33705-81403179",
           "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$144;"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:36:53.236Z",
+          "detail": "{\"address\":\"1005 16TH AVENUE S\",\"price\":229000,\"houseSf\":1589,\"bedsBaths\":\"3/2.5\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$144;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1005-16th-ave-s-saint-petersburg-fl-33705-81403179",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$144;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:10.957Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:10.957Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271005%2516TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":3,\"matchedAddress\":\"1005  16TH AVE S\",\"zoning\":\"NT-2\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":6524.81292206}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271005%2516TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"1005 16TH AVENUE S\",\"price\":229000,\"houseSf\":1589,\"bedsBaths\":\"3/2.5\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$144;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1005-16th-ave-s-saint-petersburg-fl-33705-81403179",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$144;"
         }
       ],
       "history": [
@@ -34635,7 +34729,7 @@
           "note": "[{\"id\":\"listing-ca7bdce987f2\",\"address\":\"1005 16TH AVENUE S\",\"field\":\"price\",\"before\":249000,\"after\":229000}]"
         }
       ],
-      "updatedAt": "2026-12-11T03:09:10.244Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 6524.81292206,
       "zoning": "NT-2"
     },
@@ -35541,6 +35635,21 @@
           "capturedAt": "2026-12-14T01:40:16.251Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:16.251Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272003%2510TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"2003  10TH ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5187.7501121}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272003%2510TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"2003 10TH STREET S\",\"price\":267000,\"houseSf\":1620,\"bedsBaths\":\"4/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$165;\"}",
+          "sourceUrl": "https://www.trulia.com/home/2003-10th-st-s-saint-petersburg-fl-33705-47181846",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$165;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:18.842Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:18.842Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272003%2510TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"2003  10TH ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5187.7501121}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272003%2510TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -35551,7 +35660,7 @@
           "note": "[{\"id\":\"listing-f35b50d15225\",\"address\":\"2003 10TH STREET S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-f35b50d15225\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5187.7501121,
       "zoning": "NT-1"
     },
@@ -39459,6 +39568,29 @@
           "detail": "{\"address\":\"1034 16TH AVENUE S\",\"price\":379900,\"houseSf\":1420,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$268;\"}",
           "sourceUrl": "https://www.trulia.com/home/1034-16th-ave-s-saint-petersburg-fl-33705-47182215",
           "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$268;"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:36:53.236Z",
+          "detail": "{\"address\":\"1034 16TH AVENUE S\",\"price\":379900,\"houseSf\":1420,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$268;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1034-16th-ave-s-saint-petersburg-fl-33705-47182215",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$268;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:11.580Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:11.580Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271034%2516TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":4,\"matchedAddress\":\"1034  16TH AVE S\",\"zoning\":\"NT-2\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":6260.81719467}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271034%2516TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"1034 16TH AVENUE S\",\"price\":379900,\"houseSf\":1420,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$268;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1034-16th-ave-s-saint-petersburg-fl-33705-47182215",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$268;"
         }
       ],
       "history": [
@@ -39479,7 +39611,7 @@
           "note": "[{\"id\":\"listing-0c471ba40ca3\",\"address\":\"1034 16TH AVENUE S\",\"field\":\"price\",\"before\":388000,\"after\":379900}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 6260.81719467,
       "zoning": "NT-2"
     },
@@ -40085,6 +40217,21 @@
           "capturedAt": "2026-10-28T16:31:57.264Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-10-28T16:31:57.264Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272354%2510TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"2354  10TH ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5422.00227263}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272354%2510TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"2354 10TH STREET S\",\"price\":245000,\"houseSf\":1098,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1922;eightBitItem|traditional:Price/Sqft:$223;\"}",
+          "sourceUrl": "https://www.trulia.com/home/2354-10th-st-s-saint-petersburg-fl-33705-47289754",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1922;eightBitItem|traditional:Price/Sqft:$223;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:21.694Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:21.694Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272354%2510TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"2354  10TH ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5422.00227263}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272354%2510TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -40095,7 +40242,7 @@
           "note": "[{\"id\":\"listing-d187bfa8b5ec\",\"address\":\"2354 10TH STREET S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-d187bfa8b5ec\"}]"
         }
       ],
-      "updatedAt": "2026-10-28T16:31:57.499Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5422.00227263,
       "zoning": "NT-1"
     },
@@ -41174,6 +41321,21 @@
           "capturedAt": "2026-12-14T01:40:16.374Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:16.374Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27665%2523RD%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"665  23RD AVE S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":6246.82924083}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27665%2523RD%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"665 23RD AVENUE S\",\"price\":275999,\"houseSf\":1275,\"bedsBaths\":\"3/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1947;eightBitItem|traditional:Price/Sqft:$216;\"}",
+          "sourceUrl": "https://www.trulia.com/home/665-23rd-ave-s-saint-petersburg-fl-33705-47244808",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1947;eightBitItem|traditional:Price/Sqft:$216;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:18.938Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:18.938Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27665%2523RD%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"665  23RD AVE S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":6246.82924083}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27665%2523RD%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -41194,7 +41356,7 @@
           "note": "[{\"id\":\"listing-68e29bc8aac7\",\"address\":\"665 23RD AVENUE S\",\"field\":\"price\",\"before\":289997,\"after\":275999}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 6246.82924083,
       "zoning": "NT-1"
     },
@@ -45658,6 +45820,21 @@
           "capturedAt": "2026-12-14T01:40:16.134Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:16.134Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27751%2527TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"751  27TH AVE S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":10069.1203513}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27751%2527TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"751 27TH AVENUE S\",\"price\":249000,\"houseSf\":1297,\"bedsBaths\":\"4/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$192;\"}",
+          "sourceUrl": "https://www.trulia.com/home/751-27th-ave-s-saint-petersburg-fl-33705-47289964",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$192;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:18.722Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:18.722Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27751%2527TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"751  27TH AVE S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":10069.1203513}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27751%2527TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -45673,7 +45850,7 @@
           "note": "[{\"id\":\"listing-16011627e240\",\"address\":\"751 27TH AVENUE S\",\"field\":\"price\",\"before\":269000,\"after\":249000}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 10069.1203513,
       "zoning": "NT-1"
     },
@@ -46121,6 +46298,21 @@
           "capturedAt": "2026-12-14T01:40:16.968Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:16.968Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271519%2520TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"1519  20TH AVE S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5499.91227644}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271519%2520TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"1519 20TH AVENUE S\",\"price\":309900,\"houseSf\":1712,\"bedsBaths\":\"4/2.5\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$181;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1519-20th-ave-s-saint-petersburg-fl-33705-47181415",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$181;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:19.376Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:19.376Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271519%2520TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"1519  20TH AVE S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5499.91227644}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271519%2520TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -46131,7 +46323,7 @@
           "note": "[{\"id\":\"listing-7c5e84ace578\",\"address\":\"1519 20TH AVENUE S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-7c5e84ace578\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5499.91227644,
       "zoning": "NT-1"
     },
@@ -46864,6 +47056,29 @@
           "detail": "{\"address\":\"1215 MELROSE AVENUE S\",\"price\":319000,\"houseSf\":1556,\"bedsBaths\":\"3/3\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$205;\"}",
           "sourceUrl": "https://www.trulia.com/home/1215-melrose-ave-s-saint-petersburg-fl-33705-47181359",
           "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$205;"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:36:53.236Z",
+          "detail": "{\"address\":\"1215 MELROSE AVENUE S\",\"price\":319000,\"houseSf\":1556,\"bedsBaths\":\"3/3\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$205;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1215-melrose-ave-s-saint-petersburg-fl-33705-47181359",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$205;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:11.486Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:11.486Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271215%25MELROSE%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"1215  MELROSE AVE S\",\"zoning\":\"NT-2\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5824.91063237}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271215%25MELROSE%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"1215 MELROSE AVENUE S\",\"price\":319000,\"houseSf\":1556,\"bedsBaths\":\"3/3\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$205;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1215-melrose-ave-s-saint-petersburg-fl-33705-47181359",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$205;"
         }
       ],
       "history": [
@@ -46874,7 +47089,7 @@
           "note": "[{\"id\":\"listing-108bbaa30f8d\",\"address\":\"1215 MELROSE AVENUE S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-108bbaa30f8d\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5824.91063237,
       "zoning": "NT-2"
     },
@@ -47780,6 +47995,21 @@
           "capturedAt": "2026-12-14T01:40:18.285Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:18.285Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27962%2519TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"962  19TH AVE S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5243.26947916}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27962%2519TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"962 19TH AVENUE S\",\"price\":399000,\"houseSf\":1350,\"bedsBaths\":\"5/4\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1920;eightBitItem|traditional:Price/Sqft:$296;\"}",
+          "sourceUrl": "https://www.trulia.com/home/962-19th-ave-s-saint-petersburg-fl-33705-81388414",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1920;eightBitItem|traditional:Price/Sqft:$296;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:20.487Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:20.487Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27962%2519TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"962  19TH AVE S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5243.26947916}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%27962%2519TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -47790,7 +48020,7 @@
           "note": "[{\"id\":\"listing-203275e641a1\",\"address\":\"962 19TH AVENUE S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-203275e641a1\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5243.26947916,
       "zoning": "NT-1"
     },
@@ -48251,6 +48481,22 @@
           "detail": "{\"address\":\"1430 14TH AVENUE S\",\"price\":289900,\"houseSf\":1299,\"bedsBaths\":\"4/1.5\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1964;eightBitItem|traditional:Price/Sqft:$223;\"}",
           "sourceUrl": "https://www.trulia.com/home/1430-14th-ave-s-saint-petersburg-fl-33705-47181698",
           "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1964;eightBitItem|traditional:Price/Sqft:$223;"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:36:53.236Z",
+          "detail": "{\"address\":\"1430 14TH AVENUE S\",\"price\":289900,\"houseSf\":1299,\"bedsBaths\":\"4/1.5\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1964;eightBitItem|traditional:Price/Sqft:$223;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1430-14th-ave-s-saint-petersburg-fl-33705-47181698",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1964;eightBitItem|traditional:Price/Sqft:$223;"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"1430 14TH AVENUE S\",\"price\":289900,\"houseSf\":1299,\"bedsBaths\":\"4/1.5\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1964;eightBitItem|traditional:Price/Sqft:$223;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1430-14th-ave-s-saint-petersburg-fl-33705-47181698",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1964;eightBitItem|traditional:Price/Sqft:$223;"
         }
       ],
       "history": [
@@ -48261,7 +48507,7 @@
           "note": "[{\"id\":\"listing-38f8b707dfb9\",\"address\":\"1430 14TH AVENUE S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-38f8b707dfb9\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z"
+      "updatedAt": "2026-12-20T15:37:21.786Z"
     },
     {
       "id": "listing-37a1ff72875b",
@@ -49158,6 +49404,21 @@
           "capturedAt": "2026-12-14T01:40:17.217Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:17.217Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272621%256TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"2621  6TH ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":4847.62031731}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272621%256TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"2621 6TH STREET S\",\"price\":339900,\"houseSf\":1200,\"bedsBaths\":\"3/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:2006;eightBitItem|traditional:Price/Sqft:$283;\"}",
+          "sourceUrl": "https://www.trulia.com/home/2621-6th-st-s-saint-petersburg-fl-33705-81410640",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:2006;eightBitItem|traditional:Price/Sqft:$283;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:19.695Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:19.695Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272621%256TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"2621  6TH ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":4847.62031731}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272621%256TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -49168,7 +49429,7 @@
           "note": "[{\"id\":\"listing-c6a8fe02776c\",\"address\":\"2621 6TH STREET S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-c6a8fe02776c\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 4847.62031731,
       "zoning": "NT-1"
     },
@@ -50361,6 +50622,14 @@
           "detail": "{\"address\":\"957 13TH AVENUE S\",\"price\":269900,\"houseSf\":840,\"bedsBaths\":\"2/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1920;eightBitItem|traditional:Price/Sqft:$321;\"}",
           "sourceUrl": "https://www.trulia.com/home/957-13th-ave-s-saint-petersburg-fl-33705-47181132",
           "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1920;eightBitItem|traditional:Price/Sqft:$321;"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:36:53.236Z",
+          "detail": "{\"address\":\"957 13TH AVENUE S\",\"price\":269900,\"houseSf\":840,\"bedsBaths\":\"2/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1920;eightBitItem|traditional:Price/Sqft:$321;\"}",
+          "sourceUrl": "https://www.trulia.com/home/957-13th-ave-s-saint-petersburg-fl-33705-47181132",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1920;eightBitItem|traditional:Price/Sqft:$321;"
         }
       ],
       "history": [
@@ -50371,7 +50640,7 @@
           "note": "[{\"id\":\"listing-53a4a08cee86\",\"address\":\"957 13TH AVENUE S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-53a4a08cee86\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z"
+      "updatedAt": "2026-12-20T15:37:21.786Z"
     },
     {
       "id": "listing-8c6bd5dd7227",
@@ -50750,6 +51019,21 @@
           "capturedAt": "2026-12-14T01:40:17.765Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:17.765Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%274000%25GROVE%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"4000  GROVE ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5360.71611778}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%274000%25GROVE%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"4000 GROVE STREET S\",\"price\":375000,\"houseSf\":1705,\"bedsBaths\":\"3/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1951;eightBitItem|traditional:Price/Sqft:$220;\"}",
+          "sourceUrl": "https://www.trulia.com/home/4000-grove-st-s-saint-petersburg-fl-33705-47005333",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1951;eightBitItem|traditional:Price/Sqft:$220;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:20.198Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:20.198Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%274000%25GROVE%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"4000  GROVE ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5360.71611778}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%274000%25GROVE%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -50760,7 +51044,7 @@
           "note": "[{\"id\":\"listing-bc3d66756fd7\",\"address\":\"4000 GROVE STREET S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-bc3d66756fd7\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5360.71611778,
       "zoning": "NT-1"
     },
@@ -50983,6 +51267,21 @@
           "capturedAt": "2026-12-14T01:40:18.631Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:18.631Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272511%258TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":4,\"matchedAddress\":\"2511  8TH ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5607.19385653}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272511%258TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"2511 8TH STREET S\",\"price\":400000,\"houseSf\":1484,\"bedsBaths\":\"4/3\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$270;\"}",
+          "sourceUrl": "https://www.trulia.com/home/2511-8th-st-s-saint-petersburg-fl-33705-47244851",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$270;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:20.684Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:20.684Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272511%258TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":4,\"matchedAddress\":\"2511  8TH ST S\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5607.19385653}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272511%258TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -50993,7 +51292,7 @@
           "note": "[{\"id\":\"listing-999cc53323b7\",\"address\":\"2511 8TH STREET S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-999cc53323b7\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5607.19385653,
       "zoning": "NT-1"
     },
@@ -51352,6 +51651,21 @@
           "capturedAt": "2026-12-14T01:40:19.423Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:19.423Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273555%2541ST%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"3555  41ST ST N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":4500}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273555%2541ST%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:16.101Z",
+          "detail": "{\"address\":\"3555 41ST STREET N\",\"price\":425000,\"houseSf\":1488,\"bedsBaths\":\"4/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1957;eightBitItem|traditional:Price/Sqft:$286;\"}",
+          "sourceUrl": "https://www.trulia.com/home/3555-41st-st-n-saint-petersburg-fl-33713-47046666",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1957;eightBitItem|traditional:Price/Sqft:$286;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:20.889Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:20.889Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273555%2541ST%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"3555  41ST ST N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":4500}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273555%2541ST%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -51362,7 +51676,7 @@
           "note": "[{\"id\":\"listing-d3b27b16c9da\",\"address\":\"3555 41ST STREET N\",\"field\":\"added\",\"before\":null,\"after\":\"listing-d3b27b16c9da\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 4500,
       "zoning": "NT-1"
     },
@@ -51625,7 +51939,7 @@
     {
       "id": "listing-66490dbe54ca",
       "address": "2450 34TH AVENUE N",
-      "price": 295000,
+      "price": 285000,
       "bedsBaths": "3/2",
       "houseSf": 1233,
       "maxAdu": 800,
@@ -51751,6 +52065,21 @@
           "capturedAt": "2026-12-14T01:40:16.692Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:16.692Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272450%2534TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"2450  34TH AVE N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5063.37812542}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272450%2534TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:16.101Z",
+          "detail": "{\"address\":\"2450 34TH AVENUE N\",\"price\":285000,\"houseSf\":1233,\"bedsBaths\":\"3/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1957;eightBitItem|traditional:Price/Sqft:$231;\"}",
+          "sourceUrl": "https://www.trulia.com/home/2450-34th-ave-n-saint-petersburg-fl-33713-47052115",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1957;eightBitItem|traditional:Price/Sqft:$231;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:19.038Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:19.038Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272450%2534TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"2450  34TH AVE N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":5063.37812542}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272450%2534TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -51759,9 +52088,14 @@
           "price": 295000,
           "lifecycle": "needs_verification",
           "note": "[{\"id\":\"listing-66490dbe54ca\",\"address\":\"2450 34TH AVENUE N\",\"field\":\"added\",\"before\":null,\"after\":\"listing-66490dbe54ca\"}]"
+        },
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 285000,
+          "note": "[{\"id\":\"listing-66490dbe54ca\",\"address\":\"2450 34TH AVENUE N\",\"field\":\"price\",\"before\":295000,\"after\":285000}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 5063.37812542,
       "zoning": "NT-1"
     },
@@ -52066,6 +52400,21 @@
           "capturedAt": "2026-12-14T01:40:17.376Z",
           "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-14T01:40:17.376Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273628%2538TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"3628  38TH ST N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":6416.9916347}",
           "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273628%2538TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        },
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:16.101Z",
+          "detail": "{\"address\":\"3628 38TH ST N\",\"price\":339900,\"houseSf\":1200,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1953;eightBitItem|traditional:Price/Sqft:$283;\"}",
+          "sourceUrl": "https://www.trulia.com/home/3628-38th-st-n-saint-petersburg-fl-33713-47046004",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1953;eightBitItem|traditional:Price/Sqft:$283;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:19.791Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:19.791Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273628%2538TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"3628  38TH ST N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":6416.9916347}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273628%2538TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
         }
       ],
       "history": [
@@ -52076,7 +52425,7 @@
           "note": "[{\"id\":\"listing-fa020e1f758f\",\"address\":\"3628 38TH ST N\",\"field\":\"added\",\"before\":null,\"after\":\"listing-fa020e1f758f\"}]"
         }
       ],
-      "updatedAt": "2026-12-14T01:40:19.634Z",
+      "updatedAt": "2026-12-20T15:37:21.786Z",
       "lotSf": 6416.9916347,
       "zoning": "NT-1"
     },
@@ -52266,6 +52615,271 @@
       ],
       "updatedAt": "2026-12-14T01:40:19.634Z",
       "zoning": "NTM-1"
+    },
+    {
+      "id": "listing-de0837e45ddb",
+      "address": "3500 36TH AVENUE N",
+      "price": 325000,
+      "bedsBaths": "2/2",
+      "houseSf": 1480,
+      "maxAdu": 800,
+      "adu": "yes",
+      "lifecycle": "needs_verification",
+      "evidence": [
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:16.101Z",
+          "detail": "{\"address\":\"3500 36TH AVENUE N\",\"price\":325000,\"houseSf\":1480,\"bedsBaths\":\"2/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1980;eightBitItem|traditional:Price/Sqft:$220;\"}",
+          "sourceUrl": "https://www.trulia.com/home/3500-36th-ave-n-saint-petersburg-fl-33713-47046990",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1980;eightBitItem|traditional:Price/Sqft:$220;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:19.481Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:19.481Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273500%2536TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":2,\"matchedAddress\":\"3500  36TH AVE N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":8521.47999662}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273500%2536TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 325000,
+          "lifecycle": "needs_verification",
+          "note": "[{\"id\":\"listing-de0837e45ddb\",\"address\":\"3500 36TH AVENUE N\",\"field\":\"added\",\"before\":null,\"after\":\"listing-de0837e45ddb\"}]"
+        }
+      ],
+      "updatedAt": "2026-12-20T15:37:21.786Z",
+      "lotSf": 8521.47999662,
+      "zoning": "NT-1"
+    },
+    {
+      "id": "listing-14d6900225b1",
+      "address": "4800 13th Ave N",
+      "price": 374900,
+      "bedsBaths": "3/1",
+      "houseSf": 1208,
+      "maxAdu": 800,
+      "adu": "yes",
+      "lifecycle": "needs_verification",
+      "evidence": [
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:16.101Z",
+          "detail": "{\"address\":\"4800 13th Ave N\",\"price\":374900,\"houseSf\":1208,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1946;eightBitItem|traditional:Price/Sqft:$310;eightBitItem|traditional:Parking:Garage;\"}",
+          "sourceUrl": "https://www.trulia.com/home/4800-13th-ave-n-saint-petersburg-fl-33713-47093700",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1946;eightBitItem|traditional:Price/Sqft:$310;eightBitItem|traditional:Parking:Garage;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:20.094Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:20.094Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%274800%2513TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"4800  13TH AVE N\",\"zoning\":\"NTM-1\",\"reason\":\"NTM-1 Zoning with an Existing Single-Family Detached Home\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":null,\"areaNote\":\"Qualifies by zoning; lot area not applicable\"}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%274800%2513TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 374900,
+          "lifecycle": "needs_verification",
+          "note": "[{\"id\":\"listing-14d6900225b1\",\"address\":\"4800 13th Ave N\",\"field\":\"added\",\"before\":null,\"after\":\"listing-14d6900225b1\"}]"
+        }
+      ],
+      "updatedAt": "2026-12-20T15:37:21.786Z",
+      "zoning": "NTM-1"
+    },
+    {
+      "id": "listing-1f2f82f22f23",
+      "address": "1208 17TH STREET N",
+      "price": 379900,
+      "bedsBaths": "3/2",
+      "houseSf": 1207,
+      "maxAdu": 800,
+      "adu": "yes",
+      "lifecycle": "needs_verification",
+      "evidence": [
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:16.101Z",
+          "detail": "{\"address\":\"1208 17TH STREET N\",\"price\":379900,\"houseSf\":1207,\"bedsBaths\":\"3/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1935;eightBitItem|traditional:Price/Sqft:$315;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1208-17th-st-n-saint-petersburg-fl-33713-298346239",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1935;eightBitItem|traditional:Price/Sqft:$315;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:20.295Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:20.295Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271208%2517TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"1208  17TH ST N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":6423.50259827}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271208%2517TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 379900,
+          "lifecycle": "needs_verification",
+          "note": "[{\"id\":\"listing-1f2f82f22f23\",\"address\":\"1208 17TH STREET N\",\"field\":\"added\",\"before\":null,\"after\":\"listing-1f2f82f22f23\"}]"
+        }
+      ],
+      "updatedAt": "2026-12-20T15:37:21.786Z",
+      "lotSf": 6423.50259827,
+      "zoning": "NT-1"
+    },
+    {
+      "id": "listing-30585194b7c9",
+      "address": "1101 ALCAZAR WAY S",
+      "price": 389000,
+      "bedsBaths": "3/2.5",
+      "houseSf": 1810,
+      "maxAdu": 800,
+      "adu": "yes",
+      "lifecycle": "needs_verification",
+      "evidence": [
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:12.002Z",
+          "detail": "{\"address\":\"1101 ALCAZAR WAY S\",\"price\":389000,\"houseSf\":1810,\"bedsBaths\":\"3/2.5\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1955;eightBitItem|traditional:Lot Size:0.35 acres;eightBitItem|traditional:Price/Sqft:$215;\"}",
+          "sourceUrl": "https://www.trulia.com/home/1101-alcazar-way-s-saint-petersburg-fl-33705-46953214",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1955;eightBitItem|traditional:Lot Size:0.35 acres;eightBitItem|traditional:Price/Sqft:$215;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:20.394Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:20.394Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271101%25ALCAZAR%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"1101  ALCAZAR WAY S\",\"zoning\":\"NS-2\",\"reason\":\"NS-2  zoning with minimum lot size of 10,000 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":15389.4196626}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271101%25ALCAZAR%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 389000,
+          "lifecycle": "needs_verification",
+          "note": "[{\"id\":\"listing-30585194b7c9\",\"address\":\"1101 ALCAZAR WAY S\",\"field\":\"added\",\"before\":null,\"after\":\"listing-30585194b7c9\"}]"
+        }
+      ],
+      "updatedAt": "2026-12-20T15:37:21.786Z",
+      "lotSf": 15389.4196626,
+      "zoning": "NS-2"
+    },
+    {
+      "id": "listing-9bc04c52e8e1",
+      "address": "3505 PRESCOTT STREET N",
+      "price": 399900,
+      "bedsBaths": "3/1",
+      "houseSf": 1188,
+      "maxAdu": 796,
+      "adu": "yes",
+      "lifecycle": "needs_verification",
+      "evidence": [
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:16.101Z",
+          "detail": "{\"address\":\"3505 PRESCOTT STREET N\",\"price\":399900,\"houseSf\":1188,\"bedsBaths\":\"3/1\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1946;eightBitItem|traditional:Price/Sqft:$337;eightBitItem|traditional:Parking:Garage;\"}",
+          "sourceUrl": "https://www.trulia.com/home/3505-prescott-st-n-saint-petersburg-fl-33713-47059248",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1946;eightBitItem|traditional:Price/Sqft:$337;eightBitItem|traditional:Parking:Garage;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:21.283Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:21.283Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273505%25PRESCOTT%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"3505  PRESCOTT ST N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":7531.75404824}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273505%25PRESCOTT%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 399900,
+          "lifecycle": "needs_verification",
+          "note": "[{\"id\":\"listing-9bc04c52e8e1\",\"address\":\"3505 PRESCOTT STREET N\",\"field\":\"added\",\"before\":null,\"after\":\"listing-9bc04c52e8e1\"}]"
+        }
+      ],
+      "updatedAt": "2026-12-20T15:37:21.786Z",
+      "lotSf": 7531.75404824,
+      "zoning": "NT-1"
+    },
+    {
+      "id": "listing-ecf6534518f8",
+      "address": "3440 16TH AVENUE N",
+      "price": 410000,
+      "bedsBaths": "3/2",
+      "houseSf": 1124,
+      "maxAdu": 753,
+      "adu": "yes",
+      "lifecycle": "needs_verification",
+      "evidence": [
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:16.101Z",
+          "detail": "{\"address\":\"3440 16TH AVENUE N\",\"price\":410000,\"houseSf\":1124,\"bedsBaths\":\"3/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1984;eightBitItem|traditional:Price/Sqft:$365;eightBitItem|traditional:Parking:Garage;\"}",
+          "sourceUrl": "https://www.trulia.com/home/3440-16th-ave-n-saint-petersburg-fl-33713-47087228",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1984;eightBitItem|traditional:Price/Sqft:$365;eightBitItem|traditional:Parking:Garage;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:21.488Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:21.488Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273440%2516TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":3,\"matchedAddress\":\"3440  16TH AVE N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":7500.74497911}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%273440%2516TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 410000,
+          "lifecycle": "needs_verification",
+          "note": "[{\"id\":\"listing-ecf6534518f8\",\"address\":\"3440 16TH AVENUE N\",\"field\":\"added\",\"before\":null,\"after\":\"listing-ecf6534518f8\"}]"
+        }
+      ],
+      "updatedAt": "2026-12-20T15:37:21.786Z",
+      "lotSf": 7500.74497911,
+      "zoning": "NT-1"
+    },
+    {
+      "id": "listing-f4832fd0bbff",
+      "address": "2613 26TH AVENUE N",
+      "price": 369900,
+      "bedsBaths": "3/2",
+      "houseSf": 1106,
+      "maxAdu": 741,
+      "adu": "yes",
+      "lifecycle": "needs_verification",
+      "evidence": [
+        {
+          "kind": "listing",
+          "source": "Trulia",
+          "capturedAt": "2026-12-20T15:37:16.101Z",
+          "detail": "{\"address\":\"2613 26TH AVENUE N\",\"price\":369900,\"houseSf\":1106,\"bedsBaths\":\"3/2\",\"snippet\":\"eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1973;eightBitItem|traditional:Price/Sqft:$334;\"}",
+          "sourceUrl": "https://www.trulia.com/home/2613-26th-ave-n-saint-petersburg-fl-33713-47051034",
+          "sourceText": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1973;eightBitItem|traditional:Price/Sqft:$334;"
+        },
+        {
+          "kind": "parcel",
+          "source": "City parcel lookup",
+          "capturedAt": "2026-12-20T15:37:21.591Z",
+          "detail": "{\"adu\":\"yes\",\"ambiguous\":false,\"checkedAt\":\"2026-12-20T15:37:21.591Z\",\"url\":\"https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272613%2526TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json\",\"returnedCount\":1,\"matchedAddress\":\"2613  26TH AVE N\",\"zoning\":\"NT-1\",\"reason\":\"NT Zoning and Greater or equal to 4,500 sq. ft.\",\"criteria\":\"Meets criteria for ADU\",\"lotSf\":7567.531809}",
+          "sourceUrl": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%272613%2526TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-20T15:37:21.786Z",
+          "price": 369900,
+          "lifecycle": "needs_verification",
+          "note": "[{\"id\":\"listing-f4832fd0bbff\",\"address\":\"2613 26TH AVENUE N\",\"field\":\"added\",\"before\":null,\"after\":\"listing-f4832fd0bbff\"}]"
+        }
+      ],
+      "updatedAt": "2026-12-20T15:37:21.786Z",
+      "lotSf": 7567.531809,
+      "zoning": "NT-1"
     }
   ]
 }
