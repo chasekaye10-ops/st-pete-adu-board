@@ -1,0 +1,486 @@
+{
+  "date": "2027-01-01",
+  "startedAt": "2027-01-01T18:00:08.853Z",
+  "completedAt": "2027-01-01T18:00:18.125Z",
+  "mode": "wide",
+  "gateReason": "Parcel self-test passed; fewer than three new eligible narrow candidates",
+  "dryRun": false,
+  "parcelSelfTest": {
+    "ok": true,
+    "parcel": {
+      "adu": "yes",
+      "ambiguous": false,
+      "checkedAt": "2027-01-01T18:00:09.217Z",
+      "url": "https://services2.arcgis.com/9qPLjNtocjo438CJ/arcgis/rest/services/NT_Zoning_ADU/FeatureServer/0/query?where=ADDRESS%20LIKE%20%271521%2512TH%25%27&outFields=ADDRESS,ZONING,NTCRIT,SQFT,CRITERIA&returnGeometry=false&f=json",
+      "returnedCount": 1,
+      "matchedAddress": "1521  12TH ST S",
+      "zoning": "NT-2",
+      "reason": "NT Zoning and Greater or equal to 4,500 sq. ft.",
+      "criteria": "Meets criteria for ADU",
+      "lotSf": 6225.23341117
+    },
+    "passed": true
+  },
+  "sources": [
+    {
+      "mode": "narrow",
+      "candidates": [
+        {
+          "address": "1120 11TH AVENUE S",
+          "price": 299900,
+          "houseSf": 1237,
+          "maxAdu": 800,
+          "bedsBaths": "3/2",
+          "propertyType": "single_family",
+          "source": "Trulia",
+          "sourceUrl": "https://www.trulia.com/home/1120-11th-ave-s-saint-petersburg-fl-33705-68597427",
+          "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+          "fetchedAt": "2027-01-01T18:00:10.438Z",
+          "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:2005;eightBitItem|traditional:Price/Sqft:$242;"
+        },
+        {
+          "address": "1215 MELROSE AVENUE S",
+          "price": 319000,
+          "houseSf": 1556,
+          "maxAdu": 800,
+          "bedsBaths": "3/3",
+          "propertyType": "single_family",
+          "source": "Trulia",
+          "sourceUrl": "https://www.trulia.com/home/1215-melrose-ave-s-saint-petersburg-fl-33705-47181359",
+          "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+          "fetchedAt": "2027-01-01T18:00:10.438Z",
+          "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$205;"
+        },
+        {
+          "address": "1034 16TH AVENUE S",
+          "price": 379900,
+          "houseSf": 1420,
+          "maxAdu": 800,
+          "bedsBaths": "3/1",
+          "propertyType": "single_family",
+          "source": "Trulia",
+          "sourceUrl": "https://www.trulia.com/home/1034-16th-ave-s-saint-petersburg-fl-33705-47182215",
+          "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+          "fetchedAt": "2027-01-01T18:00:10.438Z",
+          "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$268;"
+        },
+        {
+          "address": "2551 Langdon Ave S",
+          "price": 409999,
+          "houseSf": 1337,
+          "maxAdu": 800,
+          "bedsBaths": "4/2",
+          "propertyType": "single_family",
+          "source": "Coldwell Banker",
+          "sourceUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/2551-langdon-ave-s/pid_74378199/",
+          "indexUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+          "fetchedAt": "2027-01-01T18:00:11.750Z",
+          "snippet": ""
+        },
+        {
+          "address": "1234 13TH AVENUE S",
+          "price": 410000,
+          "houseSf": 1240,
+          "maxAdu": 800,
+          "bedsBaths": "3/1",
+          "propertyType": "single_family",
+          "source": "Trulia",
+          "sourceUrl": "https://www.trulia.com/home/1234-13th-ave-s-saint-petersburg-fl-33705-47182098",
+          "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+          "fetchedAt": "2027-01-01T18:00:10.438Z",
+          "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$331;"
+        },
+        {
+          "address": "1501 13TH AVENUE S",
+          "price": 320000,
+          "houseSf": 1184,
+          "maxAdu": 793,
+          "bedsBaths": "3/2",
+          "propertyType": "single_family",
+          "source": "Trulia",
+          "sourceUrl": "https://www.trulia.com/home/1501-13th-ave-s-saint-petersburg-fl-33705-47182080",
+          "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+          "fetchedAt": "2027-01-01T18:00:10.438Z",
+          "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1937;eightBitItem|traditional:Price/Sqft:$270;"
+        },
+        {
+          "address": "2550 10th Ave S",
+          "price": 260000,
+          "houseSf": 1180,
+          "maxAdu": 791,
+          "bedsBaths": "4/2",
+          "propertyType": "single_family",
+          "source": "Coldwell Banker",
+          "sourceUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/2550-10th-ave-s/pid_72219629/",
+          "indexUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+          "fetchedAt": "2027-01-01T18:00:11.750Z",
+          "snippet": ""
+        },
+        {
+          "address": "1532 13TH STREET S",
+          "price": 220000,
+          "houseSf": 1156,
+          "maxAdu": 775,
+          "bedsBaths": "3/1",
+          "propertyType": "single_family",
+          "source": "Trulia",
+          "sourceUrl": "https://www.trulia.com/home/1532-13th-st-s-saint-petersburg-fl-33705-81409354",
+          "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+          "fetchedAt": "2027-01-01T18:00:10.438Z",
+          "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1934;eightBitItem|traditional:Price/Sqft:$190;"
+        },
+        {
+          "address": "2717 13th Ave S",
+          "price": 194999,
+          "houseSf": 1020,
+          "maxAdu": 683,
+          "bedsBaths": "3/1",
+          "propertyType": "single_family",
+          "source": "Coldwell Banker",
+          "sourceUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/2717-13th-ave-s/pid_70548369/",
+          "indexUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+          "fetchedAt": "2027-01-01T18:00:11.750Z",
+          "snippet": ""
+        },
+        {
+          "address": "2548 Langdon Ave S",
+          "price": 290000,
+          "houseSf": 922,
+          "maxAdu": 618,
+          "bedsBaths": "3/2",
+          "propertyType": "single_family",
+          "source": "Coldwell Banker",
+          "sourceUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/2548-langdon-ave-s/pid_73606043/",
+          "indexUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+          "fetchedAt": "2027-01-01T18:00:11.750Z",
+          "snippet": ""
+        },
+        {
+          "address": "957 13TH AVENUE S",
+          "price": 269900,
+          "houseSf": 840,
+          "maxAdu": 563,
+          "bedsBaths": "2/1",
+          "propertyType": "single_family",
+          "source": "Trulia",
+          "sourceUrl": "https://www.trulia.com/home/957-13th-ave-s-saint-petersburg-fl-33705-47181132",
+          "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+          "fetchedAt": "2027-01-01T18:00:10.438Z",
+          "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1920;eightBitItem|traditional:Price/Sqft:$321;"
+        }
+      ],
+      "sources": [
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg,Central_Oak_Park/",
+          "fetchedAt": "2027-01-01T18:00:09.531Z",
+          "candidates": [],
+          "failure": "Response exceeds 2000000 bytes",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Homes.com",
+          "url": "https://www.homes.com/saint-petersburg-fl/central-oak-park-neighborhood/houses-for-sale/",
+          "fetchedAt": "2027-01-01T18:00:10.341Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+          "fetchedAt": "2027-01-01T18:00:10.438Z",
+          "candidates": [
+            {
+              "address": "1501 13TH AVENUE S",
+              "price": 320000,
+              "houseSf": 1184,
+              "maxAdu": 793,
+              "bedsBaths": "3/2",
+              "propertyType": "single_family",
+              "source": "Trulia",
+              "sourceUrl": "https://www.trulia.com/home/1501-13th-ave-s-saint-petersburg-fl-33705-47182080",
+              "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+              "fetchedAt": "2027-01-01T18:00:10.438Z",
+              "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1937;eightBitItem|traditional:Price/Sqft:$270;"
+            },
+            {
+              "address": "957 13TH AVENUE S",
+              "price": 269900,
+              "houseSf": 840,
+              "maxAdu": 563,
+              "bedsBaths": "2/1",
+              "propertyType": "single_family",
+              "source": "Trulia",
+              "sourceUrl": "https://www.trulia.com/home/957-13th-ave-s-saint-petersburg-fl-33705-47181132",
+              "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+              "fetchedAt": "2027-01-01T18:00:10.438Z",
+              "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1920;eightBitItem|traditional:Price/Sqft:$321;"
+            },
+            {
+              "address": "1215 MELROSE AVENUE S",
+              "price": 319000,
+              "houseSf": 1556,
+              "maxAdu": 800,
+              "bedsBaths": "3/3",
+              "propertyType": "single_family",
+              "source": "Trulia",
+              "sourceUrl": "https://www.trulia.com/home/1215-melrose-ave-s-saint-petersburg-fl-33705-47181359",
+              "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+              "fetchedAt": "2027-01-01T18:00:10.438Z",
+              "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1950;eightBitItem|traditional:Price/Sqft:$205;"
+            },
+            {
+              "address": "1034 16TH AVENUE S",
+              "price": 379900,
+              "houseSf": 1420,
+              "maxAdu": 800,
+              "bedsBaths": "3/1",
+              "propertyType": "single_family",
+              "source": "Trulia",
+              "sourceUrl": "https://www.trulia.com/home/1034-16th-ave-s-saint-petersburg-fl-33705-47182215",
+              "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+              "fetchedAt": "2027-01-01T18:00:10.438Z",
+              "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$268;"
+            },
+            {
+              "address": "1234 13TH AVENUE S",
+              "price": 410000,
+              "houseSf": 1240,
+              "maxAdu": 800,
+              "bedsBaths": "3/1",
+              "propertyType": "single_family",
+              "source": "Trulia",
+              "sourceUrl": "https://www.trulia.com/home/1234-13th-ave-s-saint-petersburg-fl-33705-47182098",
+              "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+              "fetchedAt": "2027-01-01T18:00:10.438Z",
+              "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1925;eightBitItem|traditional:Price/Sqft:$331;"
+            },
+            {
+              "address": "1120 11TH AVENUE S",
+              "price": 299900,
+              "houseSf": 1237,
+              "maxAdu": 800,
+              "bedsBaths": "3/2",
+              "propertyType": "single_family",
+              "source": "Trulia",
+              "sourceUrl": "https://www.trulia.com/home/1120-11th-ave-s-saint-petersburg-fl-33705-68597427",
+              "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+              "fetchedAt": "2027-01-01T18:00:10.438Z",
+              "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:2005;eightBitItem|traditional:Price/Sqft:$242;"
+            },
+            {
+              "address": "1532 13TH STREET S",
+              "price": 220000,
+              "houseSf": 1156,
+              "maxAdu": 775,
+              "bedsBaths": "3/1",
+              "propertyType": "single_family",
+              "source": "Trulia",
+              "sourceUrl": "https://www.trulia.com/home/1532-13th-st-s-saint-petersburg-fl-33705-81409354",
+              "indexUrl": "https://www.trulia.com/FL/Saint_Petersburg,Thirteenth_St_Heights/",
+              "fetchedAt": "2027-01-01T18:00:10.438Z",
+              "snippet": "eight bits of info|show;eightBitItem|traditional:Property Type:Single-Family Home;eightBitItem|traditional:Year Built:1934;eightBitItem|traditional:Price/Sqft:$190;"
+            }
+          ],
+          "failure": null,
+          "pagesFetched": 1,
+          "rejected": 2
+        },
+        {
+          "source": "Zillow",
+          "url": "https://www.zillow.com/thirteenth-st-heights-saint-petersburg-fl/",
+          "fetchedAt": "2027-01-01T18:00:11.222Z",
+          "candidates": [],
+          "failure": "No supported listing records; page format or access needs verification",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Coldwell Banker",
+          "url": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+          "fetchedAt": "2027-01-01T18:00:11.750Z",
+          "candidates": [
+            {
+              "address": "2551 Langdon Ave S",
+              "price": 409999,
+              "houseSf": 1337,
+              "maxAdu": 800,
+              "bedsBaths": "4/2",
+              "propertyType": "single_family",
+              "source": "Coldwell Banker",
+              "sourceUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/2551-langdon-ave-s/pid_74378199/",
+              "indexUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+              "fetchedAt": "2027-01-01T18:00:11.750Z",
+              "snippet": ""
+            },
+            {
+              "address": "2548 Langdon Ave S",
+              "price": 290000,
+              "houseSf": 922,
+              "maxAdu": 618,
+              "bedsBaths": "3/2",
+              "propertyType": "single_family",
+              "source": "Coldwell Banker",
+              "sourceUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/2548-langdon-ave-s/pid_73606043/",
+              "indexUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+              "fetchedAt": "2027-01-01T18:00:11.750Z",
+              "snippet": ""
+            },
+            {
+              "address": "2550 10th Ave S",
+              "price": 260000,
+              "houseSf": 1180,
+              "maxAdu": 791,
+              "bedsBaths": "4/2",
+              "propertyType": "single_family",
+              "source": "Coldwell Banker",
+              "sourceUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/2550-10th-ave-s/pid_72219629/",
+              "indexUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+              "fetchedAt": "2027-01-01T18:00:11.750Z",
+              "snippet": ""
+            },
+            {
+              "address": "2717 13th Ave S",
+              "price": 194999,
+              "houseSf": 1020,
+              "maxAdu": 683,
+              "bedsBaths": "3/1",
+              "propertyType": "single_family",
+              "source": "Coldwell Banker",
+              "sourceUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/2717-13th-ave-s/pid_70548369/",
+              "indexUrl": "https://www.coldwellbankerhomes.com/fl/saint-petersburg/wildwood-heights/",
+              "fetchedAt": "2027-01-01T18:00:11.750Z",
+              "snippet": ""
+            }
+          ],
+          "failure": null,
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg,Historic_Kenwood/",
+          "fetchedAt": "2027-01-01T18:00:13.040Z",
+          "candidates": [],
+          "failure": "Response exceeds 2000000 bytes",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Homes.com",
+          "url": "https://www.homes.com/saint-petersburg-fl/historic-kenwood-neighborhood/houses-for-sale/",
+          "fetchedAt": "2027-01-01T18:00:13.696Z",
+          "candidates": [],
+          "failure": "HTTP 403",
+          "pagesFetched": 1,
+          "rejected": 0
+        }
+      ],
+      "truncated": false
+    },
+    {
+      "mode": "wide",
+      "candidates": [],
+      "sources": [
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg/33705/",
+          "fetchedAt": "2027-01-01T18:00:15.070Z",
+          "candidates": [],
+          "failure": "[\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      5,\n      \"price\",\n      \"currencyCode\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      10,\n      \"price\",\n      \"currencyCode\"\n    ],\n    \"message\": \"Required\"\n  }\n]",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Zillow",
+          "url": "https://www.zillow.com/saint-petersburg-fl-33705/",
+          "fetchedAt": "2027-01-01T18:00:15.687Z",
+          "candidates": [],
+          "failure": "No supported listing records; page format or access needs verification",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg/33712/",
+          "fetchedAt": "2027-01-01T18:00:16.083Z",
+          "candidates": [],
+          "failure": "[\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      3,\n      \"price\",\n      \"currencyCode\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      9,\n      \"price\",\n      \"currencyCode\"\n    ],\n    \"message\": \"Required\"\n  }\n]",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Zillow",
+          "url": "https://www.zillow.com/saint-petersburg-fl-33712/",
+          "fetchedAt": "2027-01-01T18:00:16.706Z",
+          "candidates": [],
+          "failure": "No supported listing records; page format or access needs verification",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Trulia",
+          "url": "https://www.trulia.com/FL/Saint_Petersburg/33713/",
+          "fetchedAt": "2027-01-01T18:00:17.052Z",
+          "candidates": [],
+          "failure": "[\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      1,\n      \"price\",\n      \"price\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"object\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      1,\n      \"currentStatus\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      9,\n      \"price\",\n      \"price\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"object\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      9,\n      \"currentStatus\"\n    ],\n    \"message\": \"Required\"\n  }\n]",
+          "pagesFetched": 1,
+          "rejected": 0
+        },
+        {
+          "source": "Zillow",
+          "url": "https://www.zillow.com/saint-petersburg-fl-33713/",
+          "fetchedAt": "2027-01-01T18:00:17.746Z",
+          "candidates": [],
+          "failure": "No supported listing records; page format or access needs verification",
+          "pagesFetched": 1,
+          "rejected": 0
+        }
+      ],
+      "truncated": false
+    }
+  ],
+  "queriedAddresses": 11,
+  "matchedAddresses": 8,
+  "newEligibleNarrow": 0,
+  "changes": [
+    {
+      "id": "listing-8a264d96fdf6",
+      "address": "1532 13th St S",
+      "field": "price",
+      "before": 225000,
+      "after": 220000
+    }
+  ],
+  "failures": [
+    "Trulia: Response exceeds 2000000 bytes",
+    "Homes.com: HTTP 403",
+    "Zillow: No supported listing records; page format or access needs verification",
+    "Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "2551 Langdon Ave S: Unrecognized or missing CRITERIA verdict",
+    "2548 Langdon Ave S: Unrecognized or missing CRITERIA verdict",
+    "957 13TH AVENUE S: Unrecognized or missing CRITERIA verdict",
+    "Trulia: [\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      5,\n      \"price\",\n      \"currencyCode\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      10,\n      \"price\",\n      \"currencyCode\"\n    ],\n    \"message\": \"Required\"\n  }\n]",
+    "Trulia: [\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      3,\n      \"price\",\n      \"currencyCode\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"string\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      9,\n      \"price\",\n      \"currencyCode\"\n    ],\n    \"message\": \"Required\"\n  }\n]",
+    "Trulia: [\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      1,\n      \"price\",\n      \"price\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"object\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      1,\n      \"currentStatus\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"number\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      9,\n      \"price\",\n      \"price\"\n    ],\n    \"message\": \"Required\"\n  },\n  {\n    \"code\": \"invalid_type\",\n    \"expected\": \"object\",\n    \"received\": \"undefined\",\n    \"path\": [\n      \"props\",\n      \"searchData\",\n      \"homes\",\n      9,\n      \"currentStatus\"\n    ],\n    \"message\": \"Required\"\n  }\n]",
+    "Analysis unavailable for 1120 11th Ave S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Analysis unavailable for 1215 MELROSE AVENUE S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Analysis unavailable for 1034 16TH AVENUE S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Parcel unavailable for 2551 Langdon Ave S: Unrecognized or missing CRITERIA verdict",
+    "Analysis unavailable for 2551 Langdon Ave S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Analysis unavailable for 1234 13th Ave S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Analysis unavailable for 1501 13TH AVENUE S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Analysis unavailable for 2550 10th Ave S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Analysis unavailable for 1532 13th St S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Analysis unavailable for 2717 13th Ave S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Parcel unavailable for 2548 Langdon Ave S: Unrecognized or missing CRITERIA verdict",
+    "Analysis unavailable for 2548 Langdon Ave S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL",
+    "Parcel unavailable for 957 13TH AVENUE S: Unrecognized or missing CRITERIA verdict",
+    "Analysis unavailable for 957 13TH AVENUE S: Analysis unavailable: configure OPENAI_API_KEY and OPENAI_MODEL"
+  ],
+  "stateChanged": true,
+  "delistingEvaluated": false
+}
